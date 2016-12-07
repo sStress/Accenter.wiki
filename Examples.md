@@ -18,4 +18,10 @@ in Polyakov's output would look like:
 
 and in our output:
 
-    0,5,?;5,7,?;12,10,?;22,8,?;30,2,?;32,5,?;37,6,?;43,6,?;49,5,?;54,4,?;
+stressed:
+
+    4, 12, 23, 32, 35, 41, 48, 55
+
+tentative stress:
+
+    47, 141, 579, 676, 770, 1153, 1221, 1676

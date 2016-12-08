@@ -18,6 +18,4 @@ in Polyakov's output would look like:
 
 and in our output:
 
-stressed:
-
     7,13,21,26,28,32,34,41,49,62,74,82,89,99,106,116,122,132,147,158
